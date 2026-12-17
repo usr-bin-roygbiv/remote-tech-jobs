@@ -2,7 +2,7 @@ Open jobs from employers' own career sites, updated daily by Applystead.
 
 # Remote jobs in the US
 
-Remote roles open in the United States. 200+ jobs, updated 2026-12-15, from [Applystead](https://applystead.com/lists/remote-us?utm_source=github&utm_medium=repo&utm_campaign=remote-tech-jobs).
+Remote roles open in the United States. 200+ jobs, updated 2026-12-16, from [Applystead](https://applystead.com/lists/remote-us?utm_source=github&utm_medium=repo&utm_campaign=remote-tech-jobs).
 
 | Company | Role | Location | Posted | Pay | Apply |
 | --- | --- | --- | --- | --- | --- |
